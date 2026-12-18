@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUMINA — A curated 500+ image photography discovery portfolio spanning Nature, Mountains, Wildlife, Animals, Architecture, Travel, Cities, Beaches, Food, Technology, and Space." />
+  <title>LUMINA | Explore the World Through Images</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d4a853' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Glass Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#top" class="brand-logo" aria-label="LUMINA Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="3" />
+            <line x1="12" y1="3" x2="14.5" y2="9.5" />
+            <line x1="20.2" y1="15.5" x2="14.2" y2="13.8" />
+            <line x1="3.8" y1="15.5" x2="9.8" y2="13.8" />
+          </svg>
+        </span>
+        <span class="logo-text">LUMINA</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#gallery" class="nav-link">Discover</a></li>
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#favouritesSection" class="nav-link">Favourites</a></li>
+          <li><a href="#recentSection" class="nav-link">Recent</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="nav-random-btn" id="navRandomBtn" title="Discover a random photograph">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8" />
+              <line x1="4" y1="20" x2="21" y2="3" />
+              <polyline points="21 16 21 21 16 21" />
+              <line x1="15" y1="15" x2="21" y2="21" />
+              <line x1="4" y1="4" x2="9" y2="9" />
+            </svg>
+            <span>Random</span>
+          </button>
+
+          <a href="#favouritesSection" class="nav-fav-btn" id="navFavoritesBtn" aria-label="Jump to saved favourites">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+            <span>Favourites</span>
+            <span class="fav-badge" id="favoritesCountBadge">0</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1587514342160-aae139aba39d?auto=format&fit=crop&w=1800&q=80"
+          alt=""
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow">Curated Visual Discovery Archive</p>
+        <h1 class="hero-title" id="heroTitle">Explore the World Through Images</h1>
+        <p class="hero-subtitle">
+          Discover 500 verified photographs spanning untamed wilderness, architectural geometry,
+          vibrant cities, culinary craft, and deep-space horizons.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#gallery" class="btn-primary">
+            <span>Explore Gallery</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+          <button type="button" class="btn-secondary" id="heroRandomBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8" />
+              <line x1="4" y1="20" x2="21" y2="3" />
+              <polyline points="21 16 21 21 16 21" />
+            </svg>
+            <span>Surprise Me</span>
+          </button>
+          <button type="button" class="btn-secondary" id="heroSlideshowBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3" />
+            </svg>
+            <span>Open Viewer</span>
+          </button>
+        </div>
+
+        <div class="hero-metrics" aria-label="Archive statistics">
+          <div class="metric-item">
+            <span class="metric-value" id="heroTotalCount">500</span>
+            <span class="metric-label">Verified Photos</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">11</span>
+            <span class="metric-label">Curated Categories</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">03</span>
+            <span class="metric-label">Trusted Sources</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editor's Featured Picks Section (Clearly labeled discovery showcase, no fake metrics) -->
+    <section class="featured-section container" id="featured" aria-labelledby="featuredHeading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Discovery Spotlight</span>
+          <h2 class="section-title" id="featuredHeading">Editor&rsquo;s Featured Picks</h2>
+        </div>
+        <p class="section-note">Curated highlights across Nature, Architecture, Travel, and Space</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <!-- Main Gallery Section -->
+    <section class="gallery-section container" id="gallery" aria-labelledby="galleryHeading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Browse Archive</span>
+          <h2 class="section-title" id="galleryHeading">Photography Collection</h2>
+        </div>
+        <div class="header-meta-group">
+          <p class="image-count-display" id="imageCountDisplay" aria-live="polite">
+            Showing 36 of 500 images
+          </p>
+        </div>
+      </div>
+
+      <!-- Horizontal Category Navigation Bar -->
+      <div class="category-bar-wrap">
+        <div class="category-bar" id="categoryBar" role="tablist" aria-label="Filter photographs by category"></div>
+      </div>
+
+      <!-- Search, Suggestions, Sort & Random Controls -->
+      <div class="gallery-controls">
+        <div class="search-wrapper">
+          <div class="search-box">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search by title, category, keyword, or photographer..."
+              aria-label="Search images"
+              aria-autocomplete="list"
+              aria-controls="searchSuggestions"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear" id="searchClearBtn" aria-label="Clear search" hidden>
+              &times;
+            </button>
+          </div>
+          <div class="search-suggestions" id="searchSuggestions" role="listbox" aria-label="Search suggestions" hidden></div>
+        </div>
+
+        <div class="toolbar-actions">
+          <label class="sort-control" for="sortSelect">
+            <span class="sort-label">Sort:</span>
+            <select id="sortSelect" class="sort-select" aria-label="Sort photographs">
+              <option value="curated">Curated Order</option>
+              <option value="newest">Newest Added</option>
+              <option value="alpha-asc">Title (A &ndash; Z)</option>
+              <option value="alpha-desc">Title (Z &ndash; A)</option>
+            </select>
+          </label>
+
+          <button type="button" class="btn-outline" id="toolbarRandomBtn" title="Open a random photograph from current view">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8" />
+              <line x1="4" y1="20" x2="21" y2="3" />
+              <polyline points="21 16 21 21 16 21" />
+            </svg>
+            <span>Random Pick</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Masonry Gallery Container -->
+      <div class="masonry-grid" id="galleryGrid" aria-live="polite"></div>
+
+      <!-- Load More Pagination Controls -->
+      <div class="pagination-bar" id="paginationBar">
+        <p class="pagination-status" id="paginationStatus"></p>
+        <button type="button" class="btn-primary load-more-btn" id="loadMoreBtn">
+          <span>Load More Photographs</span>
+        </button>
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="emptyState" hidden>
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+          <circle cx="8.5" cy="8.5" r="1.5" />
+          <polyline points="21 15 16 10 5 21" />
+        </svg>
+        <h3 id="emptyStateTitle">No matching photographs found</h3>
+        <p id="emptyStateText">Try adjusting your search query, keyword, or switching categories.</p>
+        <button type="button" class="btn-primary" id="resetFiltersBtn">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- Dedicated Favourites Section -->
+    <section class="personal-section container" id="favouritesSection" aria-labelledby="favouritesHeading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Saved Collection</span>
+          <h2 class="section-title" id="favouritesHeading">Your Favourites</h2>
+        </div>
+        <div class="section-actions">
+          <span class="image-count-display" id="favouritesSectionCount">0 saved</span>
+          <button type="button" class="btn-outline btn-sm" id="clearFavouritesBtn" hidden>Clear All</button>
+        </div>
+      </div>
+
+      <div class="shelf-grid" id="favouritesGrid"></div>
+      <div class="shelf-empty" id="favouritesEmpty">
+        <p>No favourite photographs saved yet. Tap the heart icon on any photograph to save it here across visits.</p>
+      </div>
+    </section>
+
+    <!-- Recently Viewed Section -->
+    <section class="personal-section container" id="recentSection" aria-labelledby="recentHeading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">History</span>
+          <h2 class="section-title" id="recentHeading">Recently Viewed</h2>
+        </div>
+        <div class="section-actions">
+          <button type="button" class="btn-outline btn-sm" id="clearRecentBtn" hidden>Clear History</button>
+        </div>
+      </div>
+
+      <div class="recent-strip" id="recentGrid"></div>
+      <div class="shelf-empty" id="recentEmpty">
+        <p>Open any photograph in the full-screen viewer and your viewing history will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo">
+          <span class="logo-text">LUMINA</span>
+        </a>
+        <p class="footer-description">
+          A 500-image photography discovery gallery powered by verified royalty-free photography from
+          Unsplash, WordPress Photos, and Flickr Creative Commons.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Explore Categories</h4>
+        <ul class="footer-cat-list" id="footerCategoryLinks"></ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Lightbox Shortcuts</h4>
+        <ul class="shortcut-list">
+          <li><kbd>&larr;</kbd> / <kbd>&rarr;</kbd> Previous &amp; Next</li>
+          <li><kbd>Esc</kbd> Close Lightbox</li>
+          <li><kbd>Click</kbd> Full-screen View</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 2026 LUMINA Photography Discovery Archive. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="floating-top-btn" id="floatingTopBtn" aria-label="Scroll back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Accessible Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Full-Screen Lightbox Viewer -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-hidden="true"
+  >
+    <div class="lightbox-topbar">
+      <div class="lightbox-counter" id="lightboxCounter">001 / 500</div>
+      <div class="lightbox-top-actions">
+        <button
+          type="button"
+          class="lightbox-icon-btn"
+          id="lightboxFavBtn"
+          aria-label="Toggle favourite"
+          aria-pressed="false"
+          title="Favourite image"
+        >
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="lightbox-icon-btn"
+          id="lightboxDownloadBtn"
+          aria-label="Download image"
+          title="Download / View Download Source"
+        >
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="lightbox-icon-btn"
+          id="lightboxShareBtn"
+          aria-label="Share image link"
+          title="Share image link"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="lightbox-icon-btn lightbox-close"
+          id="lightboxCloseBtn"
+          aria-label="Close lightbox (Escape)"
+          title="Close (Esc)"
+        >
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="lightbox-stage">
+      <button
+        type="button"
+        class="lightbox-nav lightbox-prev"
+        id="lightboxPrevBtn"
+        aria-label="Previous image"
+        title="Previous (Left Arrow)"
+      >
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-img-wrap">
+          <div class="lightbox-loader" id="lightboxLoader" aria-hidden="true"></div>
+          <img src="" alt="" id="lightboxImg" class="lightbox-img" />
+        </div>
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-category" id="lightboxCategory"></span>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+          <div class="lightbox-attribution" id="lightboxAttribution"></div>
+        </figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-next"
+        id="lightboxNextBtn"
+        aria-label="Next image"
+        title="Next (Right Arrow)"
+      >
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Separate Image Metadata Dataset & Application Logic -->
+  <script src="js/images-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
